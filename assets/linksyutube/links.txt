@@ -1,0 +1,53 @@
+VR
+
+Meteor Strike
+https://www.youtube.com/watch?v=Ws66mK_zKG4
+
+Meteor Strike es un videojuego shooter en realidad virtual (VR) que te sumerge en una intensa batalla espacial a bordo de una nave. Dispara meteoritos entrantes, esquiva impactos a alta velocidad y pon a prueba tus reflejos en un entorno inmersivo con sonido 3D y mecánicas de disparo realistas. Vive una experiencia interactiva diseñada para máxima adrenalina y precisión en cada partida.
+
+link del juego: https://meteor-strike.vercel.app/
+
+
+3D
+
+ITZA: el despertar de la lluvia
+
+https://www.youtube.com/watch?v=SLjbb3fHpCk
+
+ITZA es un juego 3D desarrollado en unity e inspirado por la cultura precolombina, En una aldea maya consumida por la sequía, una joven es ofrecida en sacrificio para apaciguar a los dioses. Su destino la lleva a Xibalbá, el oscuro inframundo maya, donde deberá enfrentar antiguas pruebas, criaturas ancestrales y recolectar gemas sagradas como ofrenda para Chaac, el dios de la lluvia. Solo así podrá devolver la vida y la esperanza a su pueblo.
+
+itch: https://dukiejun.itch.io/itza-eldespertardela-lluvia
+
+
+Danger Zone Z
+https://www.youtube.com/watch?v=0WVUwxs8mjQ
+Danger Zone Z es un videojuego shooter en 3D desarrollado en Unity, que te sumerge en una intensa lucha por la supervivencia dentro de una zona de carga infestada de zombis. Enfréntate a diferentes tipos de enemigos, dispara para abrirte paso entre hordas y mantente en movimiento mientras buscas escapar hacia el helicóptero de extracción. Pon a prueba tus reflejos, tu precisión y tu capacidad de reacción en combates dinámicos llenos de tensión y acción constante. Vive una experiencia interactiva donde cada decisión puede significar la diferencia entre sobrevivir o quedar atrapado entre los infectados.
+
+
+Escenarios en three.js 
+
+https://www.youtube.com/watch?v=4uquw44phnA
+una colección de escenarios desarrollados con Three.js, enfocados en la exploración de entornos 3D en tiempo real dentro del navegador. Estos espacios digitales presentan composiciones visuales y atmosféricas creadas mediante el uso de modelado e iluminación, permitiendo experimentar ambientes inmersivos. El proyecto explora las posibilidades del renderizado web, combinando diseño visual y programación para construir experiencias espaciales que destacan la ambientación, la navegación y la interacción en entornos tridimensionales.
+
+2D
+Nocthalia
+https://www.youtube.com/watch?v=z3T8TS3CH3I
+NOCTHALIA es un videojuego de acción y aventura en 2D ambientado en un oscuro mundo de dark fantasy, desarrollado con Phaser. Encarnas a una valiente caballera armada con su espada, cuya misión es liberar a un pueblo atrapado bajo la amenaza de criaturas nocturnas. Enfréntate a hordas de murciélagos, recolecta monedas a lo largo del camino y supera desafiantes combates hasta llegar al enfrentamiento final contra un poderoso dragón. Explora escenarios sombríos, perfecciona tus habilidades de combate y lucha por devolver la esperanza a un reino consumido por la oscuridad.
+
+link del juego:
+
+Coralitos Sustentables
+
+itch: https://dukiejun.itch.io/coralitossustentables
+Coralitos Sustentables es un juego desarrollado en Ren’Py que busca crear conciencia sobre el blanqueamiento de corales en Colombia y la importancia de proteger los ecosistemas marinos. A lo largo de la aventura, recorrerás distintas playas tomando decisiones que influirán directamente en la salud de los arrecifes. Cada acción puede ayudar a conservar la vida marina… o acercar a los corales a su destrucción.
+
+Gol a la Democracia
+link del juego: https://69f02bc729337b0e0aa0b131--vermillion-kitten-012299.netlify.app/
+Gol a la Democracia es un juego de decisiones desarrollado en Phaser, donde cada elección dentro y fuera de la cancha definirá el destino de tu equipo de fútbol. A través de valores como la participación, el respeto y la toma de decisiones democráticas, deberás enfrentar conflictos, elegir estrategias y unir al equipo para alcanzar un solo objetivo: ganar el mundial.
+
+AR
+
+Agricultura Urbana
+link de la web: https://comedor-ar.vercel.app/
+Agricultura Urbana es una experiencia web interactiva desarrollada en colaboración con la Universidad de los Andes. A través de realidad aumentada (AR), los usuarios pueden explorar diferentes alimentos y aprender cómo cultivarlos desde casa de una manera práctica e innovadora. La experiencia permite visualizar en AR distintos platos junto con información y descripciones que fomentan la alimentación sostenible y el cultivo urbano.
+

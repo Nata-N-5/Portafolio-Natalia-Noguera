@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Natalia Noguera</title>
+  <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+  <main class="game-screen inner-screen">
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <header class="top-hud">
+      <a class="brand-panel" href="../index.html" aria-label="Inicio">
+        <span>NATALIA</span>
+        <strong>NOGUERA</strong>
+        <small aria-hidden="true">♥ ♥ ♥ ♡</small>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegacion principal">
+        <a href="../index.html"><img src="../assets/sword.png" alt=""><span>01</span>Home</a>
+        <a href="proyects.html"><img src="../assets/joystick.png" alt=""><span>02</span>Projects</a>
+        <a href="about.html"><img src="../assets/user.png" alt=""><span>03</span>About</a>
+        <a href="skills.html"><img src="../assets/estrella.png" alt=""><span>04</span>Skills</a>
+        <a class="active" href="contact.html"><img src="../assets/mail.png" alt=""><span>05</span>Contact</a>
+      </nav>
+
+      <details class="mobile-menu">
+        <summary aria-label="Abrir menu">☰</summary>
+        <a href="../index.html">Home</a>
+        <a href="proyects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </details>
+    </header>
+
+    <section class="page-panel contact-layout">
+      <div>
+        <p class="welcome">◎ Send Message</p>
+        <h1>Contact</h1>
+        <p class="page-lead">Conectemos para disenar experiencias interactivas, proyectos inmersivos o prototipos jugables.</p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Tu nombre">
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="tu@email.com">
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="6" placeholder="Cuentame sobre tu proyecto"></textarea>
+        </label>
+        <button class="start-button contact-submit" type="submit"><span>▶</span>Send Message</button>
+      </form>
+
+      <aside class="contact-links hud-card">
+        <h2>Social Portals</h2>
+        <a href="https://www.linkedin.com/in/natalia-noguera-franco/">LinkedIn</a>
+        <a href="https://www.youtube.com/@nata-chan2159">Youtube</a>
+        <a href="https://dukiejun.itch.io/">Itch.io</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nata02315@gmail.com">Email</a>
+      </aside>
+    </section>
+
+    <footer class="bottom-hud inner-bottom">
+      <div class="now-playing"><span>♪</span><p><small>Now Playing</small>Signal Online - Contact</p></div>
+      <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="system-icons music-controls">
+        <button class="music-toggle" type="button" aria-label="Reproducir musica">▶</button>
+        <button class="music-stop" type="button" aria-label="Detener musica">■</button>
+      </div>
+    </footer>
+  </main>
+  <script src="../js/musicControler.js"></script>
+</body>
+</html>

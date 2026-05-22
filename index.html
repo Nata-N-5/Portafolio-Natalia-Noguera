@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natalia Noguera | Portfolio</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <main class="game-screen">
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <header class="top-hud">
+      <a class="brand-panel" href="index.html" aria-label="Inicio">
+        <span>NATALIA</span>
+        <strong>NOGUERA</strong>
+        <small aria-hidden="true">♥ ♥ ♥ ♡</small>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegacion principal">
+        <a class="active" href="index.html">
+          <img src="assets/sword.png" alt="">
+          <span>01</span>
+          Home
+        </a>
+        <a href="html/proyects.html">
+          <img src="assets/joystick.png" alt="">
+          <span>02</span>
+          Projects
+        </a>
+        <a href="html/about.html">
+          <img src="assets/user.png" alt="">
+          <span>03</span>
+          About
+        </a>
+        <a href="html/skills.html">
+          <img src="assets/estrella.png" alt="">
+          <span>04</span>
+          Skills
+        </a>
+        <a href="html/contact.html">
+          <img src="assets/mail.png" alt="">
+          <span>05</span>
+          Contact
+        </a>
+      </nav>
+
+      <details class="mobile-menu">
+        <summary aria-label="Abrir menu">☰</summary>
+        <a href="index.html">Home</a>
+        <a href="html/proyects.html">Projects</a>
+        <a href="html/about.html">About</a>
+        <a href="html/skills.html">Skills</a>
+        <a href="html/contact.html">Contact</a>
+      </details>
+    </header>
+
+    <aside class="player-card hud-card">
+      <h2>Player 01</h2>
+      <img class="avatar" src="assets/pixelnata.png" alt="Avatar pixel de Natalia">
+      <p class="level">LVL 21</p>
+      <div class="meter-block">
+        <span>EXP</span>
+        <div class="pixel-meter"><i style="--value: 76%"></i></div>
+      </div>
+      <div class="status-block">
+        <span>Status</span>
+        <strong>✚ Online</strong>
+      </div>
+      <div class="location-block">
+        <span>Location</span>
+        <strong>Creative Realm</strong>
+      </div>
+      <div class="mini-tools" aria-label="Herramientas">
+        <img src="assets/sword.png" alt="Sword">
+        <img src="assets/control.png" alt="Control">
+        <img src="assets/gafas.png" alt="VR">
+      </div>
+    </aside>
+
+    <section class="hero-content" aria-labelledby="hero-title">
+      <p class="welcome">◎ Welcome to my world</p>
+      <h1 id="hero-title">Natalia<br>Noguera</h1>
+      <p class="role">Game Designer + Game Developer + VR Creator + Interactive Storyteller</p>
+
+      <div class="speech-box">
+        <p>I create immersive experiences through games, VR, 3D and interactive narratives.</p>
+        <p>Turning ideas into playable worlds.</p>
+      </div>
+
+      <a class="start-button" href="html/proyects.html">
+        <span>▶</span>
+        Start Adventure
+      </a>
+      <p class="press-enter">Press enter to continue</p>
+    </section>
+
+    <aside class="right-hud">
+      <section class="hud-card quest-card">
+        <h2>Current Quest</h2>
+        <p class="quest-title">
+          <img src="assets/control.png" alt="">
+          Build your legacy
+        </p>
+        <p>Create. Play. Inspire.</p>
+        <div class="progress-row">
+          <div class="pixel-meter long"><i style="--value: 75%"></i></div>
+          <strong>75%</strong>
+        </div>
+      </section>
+
+      <section class="hud-card stats-card">
+        <h2>Stats</h2>
+        <dl>
+          <div><dt>Creativity</dt><dd><span style="--value: 95%"></span>95</dd></div>
+          <div><dt>Game Dev</dt><dd><span style="--value: 90%"></span>90</dd></div>
+          <div><dt>3D Design</dt><dd><span style="--value: 85%"></span>85</dd></div>
+          <div><dt>VR Design</dt><dd><span style="--value: 80%"></span>80</dd></div>
+          <div><dt>Storytelling</dt><dd><span style="--value: 88%"></span>88</dd></div>
+          <div><dt>Problem Solving</dt><dd><span style="--value: 82%"></span>82</dd></div>
+        </dl>
+      </section>
+
+      <section class="hud-card equipment-card">
+        <h2>Equipment</h2>
+        <div>
+          <img src="assets/compu.png" alt="Computer">
+          <img src="assets/gafas.png" alt="VR headset">
+          <img src="assets/control.png" alt="Game controller">
+        </div>
+      </section>
+    </aside>
+
+    <footer class="bottom-hud">
+      <div class="now-playing">
+        <span>♪</span>
+        <p><small>Now Playing</small>8-Bit Dreams - Lofi Quest</p>
+      </div>
+      <div class="equalizer" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="system-icons music-controls" aria-label="Controles de musica">
+        <button class="music-toggle" type="button" aria-label="Reproducir musica">▶</button>
+        <button class="music-stop" type="button" aria-label="Detener musica">■</button>
+      </div>
+    </footer>
+  </main>
+  <script src="js/musicControler.js"></script>
+</body>
+</html>
